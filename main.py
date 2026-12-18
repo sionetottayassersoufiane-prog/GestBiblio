@@ -13,6 +13,9 @@ def main():
         choix = input("0 Quitter > ").strip()
         if choix == "0":
             return
+        if choix not in {str(i) for i in range(1, len(RUBRIQUES) + 1)}:
+            print("Choisis un numéro de 0 à 4.")
+            continue
         if choix in MODULES:
             import_module(MODULES[choix]).menu()
         else:
