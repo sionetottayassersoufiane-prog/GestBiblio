@@ -23,3 +23,18 @@ def charger(nom):
     if not isinstance(lignes, list) or not all(isinstance(x, dict) for x in lignes):
         raise ValueError(f"Liste de fiches attendue dans {fichier}")
     return lignes
+
+
+def enregistrer(nom, lignes):
+    cible = chemin(nom)
+    if not isinstance(lignes, list) or not all(isinstance(x, dict) for x in lignes):
+        raise ValueError("Liste de fiches attendue")
+    contenu = json.dumps(lignes, ensure_ascii=False, indent=2)
+    cible.parent.mkdir(exist_ok=True, parents=True)
+    with tempfile.NamedTemporaryFile(dir=cible.parent, delete=False, suffix=".tmp") as f:
+        tmp = Path(f.name)
+    try:
+        tmp.write_text(contenu, encoding="utf-8")
+        tmp.replace(cible)
+    finally:
+        tmp.unlink(missing_ok=True)
