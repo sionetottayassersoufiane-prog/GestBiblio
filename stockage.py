@@ -38,3 +38,14 @@ def enregistrer(nom, lignes):
         tmp.replace(cible)
     finally:
         tmp.unlink(missing_ok=True)
+
+
+def prochain(lignes):
+    return max((x["id"] for x in lignes), default=0) + 1
+
+
+def trouver(nom, numero):
+    for fiche in charger(nom):
+        if fiche["id"] == numero and fiche.get("actif", True):
+            return fiche
+    raise ValueError("Numéro inconnu ou inactif")
