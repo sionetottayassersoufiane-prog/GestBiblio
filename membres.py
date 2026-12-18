@@ -15,3 +15,7 @@ def inscrire(nom):
     fiche = dict(id=prochain(lignes), actif=True, **champs(nom))
     enregistrer(NOM, lignes + [fiche])
     return fiche
+
+
+def lister():
+    return [x for x in charger(NOM) if x["actif"]]
