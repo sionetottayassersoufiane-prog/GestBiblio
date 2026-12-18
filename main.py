@@ -22,5 +22,24 @@ def main():
             print("Rubrique indisponible")
 
 
-if __name__ == "__main__":
+def demarrer():
+    try:
+        from stockage import charger
+    except ModuleNotFoundError as erreur:
+        if erreur.name != "stockage":
+            raise
+        print("Le module de stockage manque. Vérifie l’installation de GestBiblio.")
+        return 1
+
+    for collection in ("livres", "membres", "emprunts"):
+        try:
+            charger(collection)
+        except (OSError, ValueError) as erreur:
+            print(f"Lecture impossible pour {collection} : {erreur}")
+            return 1
     main()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(demarrer())
