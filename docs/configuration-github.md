@@ -9,13 +9,10 @@ Carte : https://trello.com/c/Yfm3RVtT
 | Compte Soufiane | admin, push |
 | Doriane (dorianekoara) | write |
 | Fusion automatique | Désactivée |
-| Protection de main | Non vérifiée |
-| Approbation obligatoire | Non vérifiée |
-| Droits Nandja, Cédric, enseignant | Non vérifiés individuellement |
-| Power-Up GitHub | Non vérifié |
+| Nandja (JH04-bot) et Cédric (cedric-devlab) | Écriture confirmée le 18 décembre |
+| Protection de main | Le 14 décembre, une approbation était exigée sans dérogation |
+| GitHub dans Trello | Connexion au dépôt observée le 14 décembre |
 
-Liens réciproques présents dans les PR #8, #10, #11 et #13 et leurs cartes Trello selon les opérations de publication. PR #12 : lien Trello ajouté en commentaire.
+## Ce qui reste à vérifier
 
-## Contrôles restants
-
-Vérifier Settings > Collaborators et Settings > Branches/Rulesets, puis confirmer les droits des membres et la règle de revue indépendante. Vérifier le Power-Up dans Trello. Ne pas considérer ces paramètres comme acquis avant vérification.
+Confirmer les droits de l’enseignant et vérifier que la règle de protection est toujours active avant la première fusion. Pour chaque carte, contrôler le lien vers la demande de fusion et le lien de retour vers Trello.
