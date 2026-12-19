@@ -2,11 +2,21 @@ from datetime import date
 from stockage import charger, enregistrer, prochain, trouver
 
 
+def _date(valeur):
+    try:
+        jour = date.fromisoformat(valeur)
+        if jour.isoformat() != valeur:
+            raise ValueError
+        return jour
+    except (TypeError, ValueError) as erreur:
+        raise ValueError("Date attendue au format AAAA-MM-JJ") from erreur
+
+
 def emprunter(livre_id, membre_id, debut, echeance):
     trouver("livres", livre_id)
     trouver("membres", membre_id)
-    d = date.fromisoformat(debut)
-    e = date.fromisoformat(echeance)
+    d = _date(debut)
+    e = _date(echeance)
     if e < d:
         raise ValueError("Échéance antérieure au début")
     lignes = charger("emprunts")
@@ -26,15 +36,26 @@ def retourner(emprunt_id, retour):
             continue
         if fiche["retour"] is not None:
             raise ValueError("Ce livre a déjà été rendu pour ce prêt")
-        try:
-            jour = date.fromisoformat(retour)
-            if jour.isoformat() != retour:
-                raise ValueError
-        except (ValueError, TypeError) as erreur:
-            raise ValueError("Date de retour attendue au format AAAA-MM-JJ") from erreur
+        jour = _date(retour)
         if jour < date.fromisoformat(fiche["debut"]):
             raise ValueError("Retour antérieur au début du prêt")
         fiche["retour"] = jour.isoformat()
         enregistrer("emprunts", lignes)
         return fiche
     raise ValueError("Emprunt inconnu")
+
+
+def rendre(emprunt_id, retour):
+    return retourner(emprunt_id, retour)
+
+
+def en_cours(reference=None):
+    jour = reference or date.today()
+    if isinstance(jour, str):
+        jour = _date(jour)
+    return [dict(p, retard=_date(p["echeance"]) < jour)
+            for p in charger("emprunts") if p["retour"] is None]
+
+
+def en_retard(reference=None):
+    return [p for p in en_cours(reference) if p["retard"]]
