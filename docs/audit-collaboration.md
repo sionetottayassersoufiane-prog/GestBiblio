@@ -1,0 +1,142 @@
+# Point sur les contributions du 19 décembre 2026
+
+Photo du dépôt après la PR 34. On compte chaque identifiant de commit une seule fois, toutes branches comprises, y compris les anciens essais Java. On exclut le commit initial et le commit de fusion. Ces nombres mesurent l’activité visible. Ils ne garantissent pas les points du barème.
+
+| Membre | Commits | PR fusionnées | Revues avec commentaire |
+| --- | ---: | ---: | --- |
+| Soufiane | 57 | [1](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/16) | [Membres](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/9) et [recette](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/25), avec assistance IA |
+| Doriane | 3 | 0 | Aucune revue formelle trouvée |
+| Nandja | 1 | 0 | Aucune revue formelle trouvée |
+| Cédric | 1 | 0 | [Modèle](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/1), [séquence avec commentaire en ligne](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/13) et [lecture](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/16) |
+
+## Ce qu’il reste à prouver
+
+Le seuil visé par personne est de dix commits utiles, trois propositions fusionnées et trois revues commentées. Vérifier séparément les contributions personnelles. Les validations assistées sont signalées comme telles. Les anciennes branches et les changements en attente ne remplacent pas les contributions intégrées.
+
+Doriane a proposé les [membres](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/9), Nandja a contribué à la lecture JSON et Cédric au [plan de tests](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/25). Pour le travail croisé, Soufiane a proposé les [tests des noms](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/32) et les [contrôles de disponibilité](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/29). Vérifier après fusion les auteurs de chaque module, en particulier les contributions des autres membres aux livres et aux statistiques. Joindre les comptes rendus de rotation à la [charte](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/17).
+
+## Identifiants vérifiés
+
+[ebe88c1e](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/ebe88c1ea5310c4fe5a547567b7efc76c1c102d5) · Cedric-devlab
+
+[1b3e07de](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/1b3e07de3d0faa60fed2fcd0111bfba2ec5cc8ca) · dorianekoara
+
+[a58bc8e5](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/a58bc8e55f3c24dfd5081d6f8156fc62bb01ad00) · dorianekoara
+
+[9d904bc3](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/9d904bc329594681c23dc69d4308b8bb6931aa51) · dorianekoara
+
+[4bbb4adb](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/4bbb4adb4641925d6dc91cfa86227babff7b62da) · JH04-bot
+
+[0f96c343](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/0f96c3435795e1f9d3b56bd769dda788177c78cb) · sionetottayassersoufiane-prog
+
+[4a2189d3](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/4a2189d3da87fddfb84a1eaabbc612ee60a5f2f9) · sionetottayassersoufiane-prog
+
+[92e1e3b3](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/92e1e3b353d128f8b3149035263a9c07eaaf431f) · sionetottayassersoufiane-prog
+
+[7404d346](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/7404d34634829b2bb48cf736006cfa14820a5f14) · sionetottayassersoufiane-prog
+
+[e903c5c5](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/e903c5c5497cfeb9f2575a06c6c4ad36a9cdc13a) · sionetottayassersoufiane-prog
+
+[86ccb0ec](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/86ccb0ec96cd95aedac01ab723bdf7f0ae96d9f2) · sionetottayassersoufiane-prog
+
+[aa39c27b](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/aa39c27bd9d0d686b64b6518c7ac7302ccc6b668) · sionetottayassersoufiane-prog
+
+[829a32e9](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/829a32e99470f7e164a42e9d6f7410845cfb1228) · sionetottayassersoufiane-prog
+
+[723ddf50](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/723ddf507d584ebcec5c556da11f01772fdb2dd6) · sionetottayassersoufiane-prog
+
+[75cff280](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/75cff280cde3f6030563f6dafdae6a7afd403428) · sionetottayassersoufiane-prog
+
+[c5ff7a77](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/c5ff7a778df1ea5a38ba32c079f96b7c6fc96a02) · sionetottayassersoufiane-prog
+
+[e09e3795](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/e09e3795b828e012e830df14b6ccc9df8ad9e0aa) · sionetottayassersoufiane-prog
+
+[a2b05946](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/a2b05946a8d2a540ddea1d41c59b4bee35a727ab) · sionetottayassersoufiane-prog
+
+[f70b6239](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/f70b623955b284f014033f288f4f26bc5f5c5baa) · sionetottayassersoufiane-prog
+
+[fab66db1](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/fab66db1c90b4deaac7d0746bce7a1929dd3bff0) · sionetottayassersoufiane-prog
+
+[8075c62f](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/8075c62faa32d38e1ec117b7048477fc8358095d) · sionetottayassersoufiane-prog
+
+[bef6861a](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/bef6861ad1864a0e2248bcba573318048c757028) · sionetottayassersoufiane-prog
+
+[7ede53bd](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/7ede53bde630048ec336ff6bfd3ef2d0227759e4) · sionetottayassersoufiane-prog
+
+[808973a7](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/808973a74834ec2cc22a936e6ff0460cd69b3fe3) · sionetottayassersoufiane-prog
+
+[84235e31](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/84235e31c017c505850cb43963c2c39bfe759885) · sionetottayassersoufiane-prog
+
+[3da108ba](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/3da108ba007065f40471c06e8cfd4409be9b866c) · sionetottayassersoufiane-prog
+
+[0dca8437](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/0dca84371377ff62d1fb669e24b3ec6e32e9a44e) · sionetottayassersoufiane-prog
+
+[85e1380a](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/85e1380aae763f46ac54c81697ad7b44d3d04e62) · sionetottayassersoufiane-prog
+
+[4c117d9c](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/4c117d9c4010106f9dc56c084d3f387676f44412) · sionetottayassersoufiane-prog
+
+[40621e3e](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/40621e3e15ab4bf9cf22c673f9b0fb1313d717ed) · sionetottayassersoufiane-prog
+
+[1eec472f](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/1eec472f1538000c300b8a9753a761b7db95d9db) · sionetottayassersoufiane-prog
+
+[754267b3](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/754267b37415548d96c7ac08addbaf6940ee15df) · sionetottayassersoufiane-prog
+
+[e8114260](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/e811426066ab5476ae0e1e449fbcd39dc73a89d8) · sionetottayassersoufiane-prog
+
+[d5dea0a8](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/d5dea0a8bd3e6f1687c4d2ffc5bade9a5a5fc4c3) · sionetottayassersoufiane-prog
+
+[6f97be2f](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/6f97be2f8b1992c770e17624915c81451ec9828d) · sionetottayassersoufiane-prog
+
+[857fa9be](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/857fa9be32f1a8b4b2170fc376beb69b5058e385) · sionetottayassersoufiane-prog
+
+[cfa10ded](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/cfa10ded5e91d37e3dbb00b29aa9d021475899eb) · sionetottayassersoufiane-prog
+
+[8d364630](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/8d3646309bf214151fb2099aecc7e512af58c58d) · sionetottayassersoufiane-prog
+
+[f328a4b7](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/f328a4b7288e4406ce2a8d40b7dbc335099e1105) · sionetottayassersoufiane-prog
+
+[edb4c51e](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/edb4c51ea72578aa2baa001c84d5a1b6b7537761) · sionetottayassersoufiane-prog
+
+[18227ead](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/18227eadc8cdfd6400cd679adec1b7ceeb9b3e22) · sionetottayassersoufiane-prog
+
+[604209d1](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/604209d1d553d3592a6c2597ed2a2edf4f17d43e) · sionetottayassersoufiane-prog
+
+[3ebd62a1](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/3ebd62a1c50bada4cecf293b586e514839dd950a) · sionetottayassersoufiane-prog
+
+[b8cd8ad8](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/b8cd8ad839744a9208e1bf2cceadad2a3f1a6c94) · sionetottayassersoufiane-prog
+
+[76c934ba](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/76c934ba77f043e924cb09c855b90d73433942b6) · sionetottayassersoufiane-prog
+
+[d73e9b35](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/d73e9b35ea7c5bd2e763c1c4c13ed273dc8a4ece) · sionetottayassersoufiane-prog
+
+[500ed350](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/500ed350b211544612e6baa780ca0f9d83c74dc7) · sionetottayassersoufiane-prog
+
+[b5f59041](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/b5f590416fe64f0231e05f58b42a41e37e52ffa0) · sionetottayassersoufiane-prog
+
+[ffcc2435](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/ffcc2435c5c05ed787be4ce90567a87a67e8783d) · sionetottayassersoufiane-prog
+
+[23bd64f4](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/23bd64f48a8ac005929ade3a04e7dcadd19c34e0) · sionetottayassersoufiane-prog
+
+[5598c562](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/5598c562fcc69d3241d618705198540f7fbb8172) · sionetottayassersoufiane-prog
+
+[007af882](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/007af882438370a2b8dd4369ac0adca78483161f) · sionetottayassersoufiane-prog
+
+[48882413](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/48882413cabd50f0ee03c87ffa76ad15afee88ca) · sionetottayassersoufiane-prog
+
+[55ec8a08](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/55ec8a08c84b48c63e7186204fa33621259f3067) · sionetottayassersoufiane-prog
+
+[4490d298](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/4490d298cb16275aa32553585e9783233124e57f) · sionetottayassersoufiane-prog
+
+[704789db](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/704789db04f56e56c2bd62d18e51013dcb072031) · sionetottayassersoufiane-prog
+
+[ada741a6](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/ada741a6e8ddf18af80cb225685f44a4daa75ee3) · sionetottayassersoufiane-prog
+
+[47969ab8](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/47969ab889dbb041b784ff1378723e41928a44b4) · sionetottayassersoufiane-prog
+
+[39466274](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/39466274dd9589d5d71c7f33855301166884a358) · sionetottayassersoufiane-prog
+
+[a56e717c](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/a56e717c8f7b05fe251bb904b4b5a6e1bdb0af68) · sionetottayassersoufiane-prog
+
+[5db493ed](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/5db493ed5cac65a6b9063e9c53636c5bea59554a) · sionetottayassersoufiane-prog
+
+[3c3b5f8a](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/3c3b5f8af15df7a147d0edef249d14bb2ccad465) · sionetottayassersoufiane-prog
