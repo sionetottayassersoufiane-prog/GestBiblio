@@ -51,6 +51,10 @@ Les dates sont au format ISO 8601 (AAAA-MM-JJ). Un retour absent est représent�
 - Un refus métier ne modifie aucun fichier.
 - Un fichier absent au démarrage représente une liste vide ; un fichier corrompu est signalé sans écrasement.
 
+## Calcul du prochain numéro
+
+Chaque collection commence à 1. Pour ajouter une fiche, on prend le plus grand identifiant de la collection, y compris les fiches inactives, et on ajoute 1. Par exemple, si les livres 1 et 2 existent et que le livre 2 a été retiré, le prochain livre reçoit le numéro 3. On conserve ainsi les références des anciens prêts.
+
 ## Contrôles attendus
 
 | Cas | Résultat |
