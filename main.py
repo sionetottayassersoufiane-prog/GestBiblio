@@ -2,7 +2,7 @@
 from importlib import import_module
 
 RUBRIQUES = ["Livres", "Membres", "Emprunts", "Statistiques"]
-MODULES = {"1": "menu_livres", "3": "menu_prets"}
+MODULES = {"1": "menu_livres", "2": "menu_membres", "3": "menu_prets", "4": "menu_stats"}
 
 
 def main():
