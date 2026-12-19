@@ -44,6 +44,7 @@ sequenceDiagram
 |---|---|
 | Prêt valide | Une fiche ajoutée |
 | Livre déjà emprunté | Refus, fichier inchangé |
+| Livre ou membre inconnu | Le menu indique le numéro inconnu ou inactif et la collection concernée. Aucun fichier ne change. |
 | Membre inactif | Refus, fichier inchangé |
 | Livre inactif | Refus, fichier inchangé |
 | Échéance antérieure | Refus, fichier inchangé |
