@@ -1,12 +1,4 @@
-from datetime import date
-from emprunts import emprunter, retourner
-from stockage import charger
-
-
-def en_cours(reference=None):
-    jour = reference or date.today()
-    return [dict(p, retard=date.fromisoformat(p["echeance"]) < jour)
-            for p in charger("emprunts") if p["retour"] is None]
+from emprunts import emprunter, retourner, en_cours
 
 
 def numero(libelle):
