@@ -2,7 +2,7 @@
 from importlib import import_module
 
 RUBRIQUES = ["Livres", "Membres", "Emprunts", "Statistiques"]
-MODULES = {}
+MODULES = {"1": "menu_livres", "3": "menu_prets"}
 
 
 def main():
@@ -17,7 +17,14 @@ def main():
             print("Choisis un numéro de 0 à 4.")
             continue
         if choix in MODULES:
-            import_module(MODULES[choix]).menu()
+            try:
+                module = import_module(MODULES[choix])
+            except ModuleNotFoundError as erreur:
+                if erreur.name != MODULES[choix]:
+                    raise
+                print("Rubrique indisponible")
+                continue
+            module.menu()
         else:
             print("Rubrique indisponible")
 
