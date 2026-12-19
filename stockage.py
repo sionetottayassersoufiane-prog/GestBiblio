@@ -1,3 +1,4 @@
+"""Stockage local, prévu pour un seul processus."""
 from pathlib import Path
 import json
 import os
@@ -25,12 +26,23 @@ def charger(nom):
     return lignes
 
 
+def prochain(lignes):
+    return max((x["id"] for x in lignes), default=0) + 1
+
+
+def trouver(nom, numero):
+    for fiche in charger(nom):
+        if fiche["id"] == numero and fiche.get("actif", True):
+            return fiche
+    raise ValueError(f"Numéro inconnu ou inactif dans {nom}")
+
+
 def enregistrer(nom, lignes):
     cible = chemin(nom)
     if not isinstance(lignes, list) or not all(isinstance(x, dict) for x in lignes):
         raise ValueError("Liste de fiches attendue")
-    contenu = json.dumps(lignes, ensure_ascii=False, indent=2)
     cible.parent.mkdir(exist_ok=True, parents=True)
+    contenu = json.dumps(lignes, ensure_ascii=False, indent=2)
     with tempfile.NamedTemporaryFile(dir=cible.parent, delete=False, suffix=".tmp") as f:
         tmp = Path(f.name)
     try:
