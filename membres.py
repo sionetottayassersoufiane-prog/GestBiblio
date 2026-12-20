@@ -11,6 +11,9 @@ def champs(nom):
 
 
 def inscrire(nom):
+    if not nom or not nom.strip():
+        raise ValueError("Le nom est obligatoire")
+
     lignes = charger(NOM)
     fiche = dict(id=prochain(lignes), actif=True, **champs(nom))
     enregistrer(NOM, lignes + [fiche])
