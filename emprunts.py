@@ -59,3 +59,16 @@ def en_cours(reference=None):
 
 def en_retard(reference=None):
     return [p for p in en_cours(reference) if p["retard"]]
+
+
+def details(prets):
+    """Ajoute le titre du livre et le nom du membre à chaque prêt actif."""
+    import livres
+    import membres
+
+    titres = {fiche["id"]: fiche["titre"] for fiche in livres.lister()}
+    noms = {fiche["id"]: fiche["nom"] for fiche in membres.lister()}
+    return [
+        dict(pret, titre=titres[pret["livre_id"]], nom=noms[pret["membre_id"]])
+        for pret in prets
+    ]
