@@ -48,3 +48,15 @@ Nandja coordonne la remise et les fiches de coévaluation. Cédric intègre les 
 Le sujet demande par personne 10 commits utiles, 3 propositions fusionnées et 3 revues commentées. Vérifier aussi une contribution extérieure au responsable sur chaque module, les quatre accords sur la charte, la rotation des rôles et la coévaluation.
 
 Faire essayer le programme par une personne et consigner ses remarques. Vérifier les étiquettes et les responsables sur Trello, puis expliquer en commentaire les cartes encore ouvertes. Relancer les tests depuis une copie propre de main, vérifier les accès du professeur aux deux espaces et publier la version v1.0 après validation.
+
+## État de la revue GitHub — 21 décembre 2026
+
+La revue de qualité a enregistré des approbations formelles sur 18 propositions : #1, #10, #11, #12, #15, #24, #26, #27, #29, #30, #31, #33, #34, #39, #41, #47, #48 et #49. Ces approbations portent sur les changements examinés ; elles ne signifient pas que les propositions sont fusionnées ni que la version intégrée a été testée.
+
+Deux demandes de correction restent ouvertes :
+- **#36 — archive vérifiée** : compléter la liste des fichiers requis, notamment les menus Membres et Statistiques, puis refaire l'essai sur une version complète.
+- **#46 — membres** : placer les tests dans le dossier découvert par `verifier.py` (actuellement `tests/`) ou adapter explicitement la découverte, puis confirmer l'exécution de la suite.
+
+Les PR #44 (fiche de dépannage) et #45 (bilan des tests) sont des contributions de Cédric : elles nécessitent une relecture indépendante et ne doivent pas être auto-approuvées. La PR #43 reste une demande de revue commune en brouillon.
+
+Aucune fusion ni exécution de la suite sur la branche `main` n'est attestée par cette revue. Avant la remise, vérifier l'intégration des dépendances dans le bon ordre, lancer `python verifier.py` et `python recette25.py` sur le SHA réellement présent sur `main`, puis effectuer la recette manuelle et conserver les sorties. Ne pas annoncer le projet comme validé tant que ces preuves ne sont pas disponibles.
