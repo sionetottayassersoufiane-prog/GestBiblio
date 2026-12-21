@@ -41,3 +41,13 @@ class Chevauchement(TestCase):
 
         nouveau = emprunter(self.livre["id"], 1, "2026-01-05", "2026-01-08")
         self.assertEqual(nouveau["debut"], "2026-01-05")
+    def test_autorise_chevauchement_pour_un_autre_livre(self):
+        ancien = emprunter(self.livre["id"], 1, "2026-01-01", "2026-01-10")
+        retourner(ancien["id"], "2026-01-04")
+        autre_livre = livres.ajouter("Hiver", "Moussa")
+
+        nouveau = emprunter(autre_livre["id"], 1, "2026-01-02", "2026-01-06")
+
+        self.assertEqual(nouveau["livre_id"], autre_livre["id"])
+        self.assertEqual(nouveau["debut"], "2026-01-02")
+
