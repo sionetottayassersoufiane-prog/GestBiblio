@@ -12,7 +12,19 @@ Ouvre le menu avec `python main.py`. Choisis 1 pour ajouter un livre, puis 2 dan
 
 ## Répartition
 
-Soufiane gère les livres, coordonne le projet et aide Nandja sur le code. Nandja pilote les choix techniques et les emprunts. Cédric suit les statistiques et les tests. Doriane gère les membres, la documentation et les échanges de l’équipe.
+Soufiane développe le catalogue et aide Nandja sur les emprunts. Cédric développe les statistiques et Doriane gère les membres.
+
+## Rotation proposée dans la [charte](docs/charte.md)
+
+Les rôles changent quand toutes les cartes du jalon sont terminées. Au point suivant, on confirme le passage de relais et on choisit les prochaines cartes. Les responsables des modules restent les mêmes.
+
+Au jalon 1, Soufiane coordonne, Nandja intègre, Cédric vérifie la qualité et Doriane tient la documentation.
+
+Au jalon 2, Doriane coordonne, Soufiane intègre, Nandja vérifie la qualité et Cédric tient la documentation.
+
+Au jalon 3, Cédric coordonne, Doriane intègre, Soufiane vérifie la qualité et Nandja tient la documentation.
+
+Au jalon 4, Nandja coordonne, Cédric intègre, Doriane vérifie la qualité et Soufiane tient la documentation.
 
 ## Données
 
