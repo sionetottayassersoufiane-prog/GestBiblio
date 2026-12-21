@@ -57,3 +57,48 @@ class Affichage(TestCase):
             menu_stats.menu()
 
         sortie.assert_any_call("Fichier illisible")
+
+    def test_actualisation_reflete_un_retour_reel(self):
+        stockage.enregistrer(
+            "livres",
+            [
+                {"id": 1, "titre": "Été", "actif": True},
+                {"id": 2, "titre": "Hiver", "actif": True},
+            ],
+        )
+        stockage.enregistrer("membres", [{"id": 1, "nom": "Awa"}])
+        stockage.enregistrer(
+            "emprunts",
+            [{"id": 1, "livre_id": 1, "membre_id": 1, "retour": None}],
+        )
+
+        appels = 0
+
+        def choisir(_invite):
+            nonlocal appels
+            appels += 1
+            if appels == 1:
+                stockage.enregistrer(
+                    "emprunts",
+                    [{"id": 1, "livre_id": 1, "membre_id": 1, "retour": "2026-12-20"}],
+                )
+                return "1"
+            return "0"
+
+        with patch("builtins.input", side_effect=choisir), patch(
+            "builtins.print"
+        ) as sortie:
+            menu_stats.menu()
+
+        taux = [
+            appel.args[0]
+            for appel in sortie.call_args_list
+            if appel.args and isinstance(appel.args[0], str)
+            and appel.args[0].startswith("Occupation du catalogue")
+        ]
+        self.assertEqual(
+            taux,
+            ["Occupation du catalogue : 50 %", "Occupation du catalogue : 0 %"],
+        )
+        sortie.assert_any_call(1, "Été", 1)
+        sortie.assert_any_call(1, "Awa", 1)
