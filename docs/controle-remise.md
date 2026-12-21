@@ -15,3 +15,13 @@ Le 28 décembre, on vise 18 h à Ouagadougou. La limite est fixée à 23 h 59. S
 ## Fiche individuelle de préparation
 
 Pour chaque personne évaluée, indiquer le rôle réellement tenu, une contribution vérifiable avec son lien, un exemple d’entraide et une piste de progrès. Reporter ces éléments dans le formulaire demandé. Garder les appréciations personnelles hors du dépôt public.
+
+## État opérationnel au 21 décembre 2026
+
+- Les PR #36 et #46 ont reçu des commits correctifs sur leurs branches : compléter les prérequis de l'archive et placer les tests membres dans `tests/`. Les auteurs doivent vérifier ces commits et relancer les tests sur la branche intégrée.
+- Les PR #44 et #45 attendent une revue indépendante ; elles ne doivent pas être auto-approuvées par leur auteur.
+- La PR #43 reste le support de recette commune. Elle ne doit être déclarée prête qu'après exécution et consignation des parcours.
+- Aucun résultat d'exécution CI n'est disponible pour les derniers commits correctifs. L'exécution de `python verifier.py`, de `python recette25.py` et de la recette manuelle sur `main` reste à prouver.
+- Ne créer le tag v1.0 et ne publier l'archive qu'après réussite des contrôles sur un SHA précis de `main`.
+
+Cette liste est un état de suivi, pas une attestation de validation.
