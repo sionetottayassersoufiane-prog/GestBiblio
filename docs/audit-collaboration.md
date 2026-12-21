@@ -140,3 +140,11 @@ Doriane a proposé les [membres](https://github.com/sionetottayassersoufiane-pro
 [5db493ed](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/5db493ed5cac65a6b9063e9c53636c5bea59554a) · sionetottayassersoufiane-prog
 
 [3c3b5f8a](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/3c3b5f8af15df7a147d0edef249d14bb2ccad465) · sionetottayassersoufiane-prog
+
+## Mise à jour du 21 décembre 2026
+
+Le tableau ci-dessus reste une photographie historique arrêtée après la PR 34 ; il ne doit pas être présenté comme le décompte final. Depuis cette photographie, de nouvelles propositions et revues ont été ouvertes, notamment les PR 36 à 49. Le nombre de commits et de PR fusionnées doit être recalculé sur l'historique Git réel, auteur par auteur, après intégration des contributions en attente.
+
+Les 18 approbations de revue enregistrées par Cédric ne sont pas des revues commentées par lui et ne remplacent pas les trois revues commentées exigées par personne. Les PR #44 et #45 sont des contributions de Cédric et attendent une revue indépendante. Les corrections proposées sur #36 et #46 attendent encore une validation par leurs auteurs et une revue indépendante.
+
+Ne pas compter les commits d'assistance, les commits de fusion, les commits vides ou les commits d'un compte partagé comme preuve automatique d'une contribution personnelle. Conserver les liens vers les commits et les PR effectivement fusionnées.
