@@ -43,3 +43,17 @@ def supprimer(numero):
             enregistrer(NOM, lignes)
             return fiche
     raise ValueError("Livre inconnu ou inactif")
+
+
+def rechercher(texte):
+    """Renvoie les exemplaires actifs dont le titre ou l'auteur contient le texte."""
+    from unicodedata import normalize
+
+    def normaliser(valeur):
+        return normalize("NFC", valeur.strip()).casefold()
+
+    motif = normaliser(texte)
+    if not motif:
+        return []
+    return [livre for livre in lister()
+            if motif in normaliser(livre["titre"]) or motif in normaliser(livre["auteur"])]
