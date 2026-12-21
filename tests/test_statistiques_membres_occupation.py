@@ -15,6 +15,7 @@ class StatistiquesMembres(TestCase):
                 {"membre_id": 8, "retour": "2026-12-18"},
                 {"membre_id": 3, "retour": None},
                 {"membre_id": 8, "retour": None},
+                {"membre_id": 3, "retour": "2026-12-19"},
             ],
         }
         with patch("stats.charger", side_effect=donnees.__getitem__):
@@ -23,8 +24,8 @@ class StatistiquesMembres(TestCase):
         self.assertEqual(
             resultat,
             [
+                {"id": 3, "nom": "Moussa", "prets": 2},
                 {"id": 8, "nom": "Awa", "prets": 2},
-                {"id": 3, "nom": "Moussa", "prets": 1},
             ],
         )
 
