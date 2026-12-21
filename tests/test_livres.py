@@ -31,3 +31,22 @@ class TestLivres(unittest.TestCase):
         stockage.enregistrer("livres", [a])
         self.assertEqual(livres.lister(), [])
         self.assertGreater(livres.ajouter("Autre", "Auteur")["id"], a["id"])
+
+    def test_modifier(self):
+        a = livres.ajouter("Ancien", "Auteur")
+        b = livres.modifier(a["id"], "Nouveau", "Auteur")
+        self.assertEqual(b["id"], a["id"])
+        self.assertEqual(livres.lister()[0]["titre"], "Nouveau")
+
+    def test_retrait(self):
+        a = livres.ajouter("Titre", "Auteur")
+        livres.supprimer(a["id"])
+        self.assertEqual(livres.lister(), [])
+        self.assertFalse(stockage.charger("livres")[0]["actif"])
+
+    def test_retrait_emprunte(self):
+        a = livres.ajouter("Titre", "Auteur")
+        stockage.enregistrer("emprunts", [{"livre_id": a["id"], "retour": None}])
+        with self.assertRaises(ValueError):
+            livres.supprimer(a["id"])
+        self.assertEqual(livres.lister(), [a])
