@@ -15,13 +15,18 @@ def livres_populaires():
 
 
 def membres_actifs():
-    """Nombre de prêts par membre, retours inclus. À égalité, numéro croissant."""
-    noms = {m["id"]: m["nom"] for m in charger("membres")}
+    """Nombre de prêts historiques des membres actifs. À égalité, numéro croissant."""
+    noms = {
+        m["id"]: m["nom"]
+        for m in charger("membres")
+        if m.get("actif", True)
+    }
     compte = Counter(p["membre_id"] for p in charger("emprunts"))
     resultat = []
     for numero, total in sorted(compte.items(), key=lambda x: (-x[1], x[0])):
         if numero not in noms:
-            raise ValueError(f"Membre absent de l’historique : {numero}")
+            # Un membre inactif peut rester dans l'historique sans figurer au classement.
+            continue
         resultat.append({"id": numero, "nom": noms[numero], "prets": total})
     return resultat
 
