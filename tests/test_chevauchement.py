@@ -1,0 +1,43 @@
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest import TestCase
+from unittest.mock import patch
+
+import stockage
+import livres
+from emprunts import emprunter, retourner
+
+
+class Chevauchement(TestCase):
+    def setUp(self):
+        self.dossier = TemporaryDirectory()
+        self.addCleanup(self.dossier.cleanup)
+        patcher = patch.object(stockage, "DOSSIER", Path(self.dossier.name))
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        stockage.enregistrer("membres", [{"id": 1, "actif": True}])
+        self.livre = livres.ajouter("Été", "Awa")
+
+    def test_refuse_periode_chevauchante_apres_retour_sans_ecriture(self):
+        ancien = emprunter(self.livre["id"], 1, "2026-01-01", "2026-01-10")
+        retourner(ancien["id"], "2026-01-04")
+        avant = stockage.charger("emprunts")
+
+        with self.assertRaisesRegex(ValueError, "chevauch"):
+            emprunter(self.livre["id"], 1, "2026-01-02", "2026-01-03")
+
+        self.assertEqual(stockage.charger("emprunts"), avant)
+
+    def test_refuse_chevauchement_le_jour_du_retour(self):
+        ancien = emprunter(self.livre["id"], 1, "2026-01-01", "2026-01-10")
+        retourner(ancien["id"], "2026-01-04")
+
+        with self.assertRaisesRegex(ValueError, "chevauch"):
+            emprunter(self.livre["id"], 1, "2026-01-04", "2026-01-06")
+
+    def test_autorise_periode_apres_le_retour(self):
+        ancien = emprunter(self.livre["id"], 1, "2026-01-01", "2026-01-10")
+        retourner(ancien["id"], "2026-01-04")
+
+        nouveau = emprunter(self.livre["id"], 1, "2026-01-05", "2026-01-08")
+        self.assertEqual(nouveau["debut"], "2026-01-05")
