@@ -20,8 +20,20 @@ def inscrire(nom):
     return fiche
 
 
+def modifier(id, nom):
+    valeurs = champs(nom)
+    trouver(NOM, id)
+    lignes = charger(NOM)
+    fiche = next(x for x in lignes if x["id"] == id and x.get("actif", True))
+    fiche.update(valeurs)
+    enregistrer(NOM, lignes)
+    return fiche
+
+
 def lister():
     return [x for x in charger(NOM) if x["actif"]]
+
+
 def desinscrire(id):
     trouver(NOM, id)
     if any(x["membre_id"] == id and x["retour"] is None for x in charger("emprunts")):
