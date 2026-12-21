@@ -64,10 +64,13 @@ def en_retard(reference=None):
 def details(prets):
     """Ajoute le titre du livre et le nom du membre à chaque prêt actif."""
     import livres
-    import membres
 
     titres = {fiche["id"]: fiche["titre"] for fiche in livres.lister()}
-    noms = {fiche["id"]: fiche["nom"] for fiche in membres.lister()}
+    noms = {
+        fiche["id"]: fiche["nom"]
+        for fiche in charger("membres")
+        if fiche.get("actif", True)
+    }
     return [
         dict(pret, titre=titres[pret["livre_id"]], nom=noms[pret["membre_id"]])
         for pret in prets
