@@ -63,3 +63,11 @@ class TauxOccupation(TestCase):
         donnees = {"livres": [], "emprunts": []}
         with patch("stats.charger", side_effect=donnees.__getitem__):
             self.assertEqual(taux_occupation(), 0.0)
+
+    def test_catalogue_sans_exemplaire_actif(self):
+        donnees = {
+            "livres": [{"id": 7, "actif": False}],
+            "emprunts": [{"livre_id": 7, "retour": None}],
+        }
+        with patch("stats.charger", side_effect=donnees.__getitem__):
+            self.assertEqual(taux_occupation(), 0.0)
