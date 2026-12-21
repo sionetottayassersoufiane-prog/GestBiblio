@@ -46,3 +46,14 @@ class Enregistrement(TestCase):
 
         self.assertEqual(fichier.read_text(encoding="utf-8"), contenu_initial)
         self.assertEqual(list(self.dossier.glob("*.tmp")), [])
+
+    def test_echec_serialisation_conserve_le_fichier_existant(self):
+        stockage.enregistrer("livres", [{"id": 1, "titre": "Livre initial"}])
+        fichier = stockage.chemin("livres")
+        contenu_initial = fichier.read_text(encoding="utf-8")
+
+        with self.assertRaises(TypeError):
+            stockage.enregistrer("livres", [{"id": 2, "metadata": {1, 2, 3}}])
+
+        self.assertEqual(fichier.read_text(encoding="utf-8"), contenu_initial)
+        self.assertEqual(list(self.dossier.glob("*.tmp")), [])
