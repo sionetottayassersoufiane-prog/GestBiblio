@@ -20,8 +20,15 @@ def emprunter(livre_id, membre_id, debut, echeance):
     if e < d:
         raise ValueError("Échéance antérieure au début")
     lignes = charger("emprunts")
-    if any(x["livre_id"] == livre_id and x["retour"] is None for x in lignes):
-        raise ValueError("Livre déjà emprunté")
+    for ancien in lignes:
+        if ancien["livre_id"] != livre_id:
+            continue
+        if ancien["retour"] is None:
+            raise ValueError("Livre déjà emprunté")
+        debut_ancien = _date(ancien["debut"])
+        retour_ancien = _date(ancien["retour"])
+        if d <= retour_ancien and e >= debut_ancien:
+            raise ValueError("Période d'emprunt chevauchante")
     fiche = dict(id=prochain(lignes), livre_id=livre_id, membre_id=membre_id,
                  debut=d.isoformat(), echeance=e.isoformat(), retour=None)
     enregistrer("emprunts", lignes + [fiche])
