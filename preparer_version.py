@@ -16,7 +16,8 @@ if __name__ == "__main__":
             or (n.startswith("tests/") and n.endswith(".py"))
             or (n.startswith("docs/") and n.endswith(".md")))]
     requis = {"main.py", "livres.py", "membres.py", "emprunts.py", "stats.py",
-              "stockage.py", "verifier.py", "README.md", "menu_livres.py", "menu_prets.py"}
+              "stockage.py", "verifier.py", "README.md", "menu_livres.py", "menu_prets.py",
+              "menu_membres.py", "menu_stats.py"}
     if requis.difference(noms):
         sys.exit("Fichiers manquants " + str(sorted(requis.difference(noms))))
     with TemporaryDirectory() as dossier:
