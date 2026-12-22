@@ -1,3 +1,50 @@
+# Suivi des contributions du 22 décembre 2026
+
+Relevé des 55 branches avant le commit de cette mise à jour, avec main à 0eaa245. Ce tableau remplace les chiffres plus anciens conservés en bas du document.
+
+| Membre | Commits hors fusion | PR fusionnées dans main | PR fusionnées en répétition | PR d’autres auteurs relues avec commentaire |
+| --- | ---: | ---: | ---: | ---: |
+| Soufiane | 69 | 16 | 0 | 11 |
+| Cédric | 22 | 1 | 2 | 22 |
+| Doriane | 13 | 2 | 0 | 9 |
+| Nandja | 17 | 6 | 0 | 11 |
+
+Chaque identifiant de commit est compté une seule fois, en incluant le premier commit et en excluant les fusions à plusieurs parents. Quand GitHub ne rattache pas un auteur à un compte, le nom Git sert de référence. Deux commits distincts peuvent porter le même travail. La pertinence des dix contributions attendues reste à examiner sur les différences réelles.
+
+Une relecture correspond à une proposition d’un autre auteur avec une revue écrite ou une remarque sur une ligne. Une demande de modification peut donc compter comme relecture sans autoriser la fusion.
+
+Les quatre membres ont commenté au moins trois propositions. Doriane a deux fusions et il lui en manque une pour atteindre trois. Les PR 44 et 45 de Cédric sont intégrées à la branche de répétition. Leurs documents doivent encore rejoindre main. Le contrôle final doit aussi vérifier les contributions croisées et la rotation effective des responsabilités.
+
+## Liens GitHub
+
+### Soufiane
+
+Propositions fusionnées au moment du relevé [1](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/1), [10](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/10), [11](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/11), [12](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/12), [15](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/15), [16](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/16), [20](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/20), [24](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/24), [26](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/26), [27](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/27), [29](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/29), [30](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/30), [31](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/31), [33](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/33), [34](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/34), [39](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/39).
+
+Propositions relues [9](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/9), [25](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/25), [42](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/42), [44](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/44), [45](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/45), [46](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/46), [48](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/48), [50](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/50), [51](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/51), [52](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/52), [53](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/53).
+
+### Cédric
+
+Propositions fusionnées au moment du relevé [25](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/25), [44](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/44), [45](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/45).
+
+Propositions relues [1](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/1), [10](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/10), [11](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/11), [12](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/12), [13](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/13), [15](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/15), [16](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/16), [24](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/24), [26](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/26), [27](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/27), [29](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/29), [30](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/30), [31](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/31), [33](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/33), [34](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/34), [36](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/36), [39](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/39), [41](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/41), [46](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/46), [47](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/47), [48](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/48), [49](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/49).
+
+### Doriane
+
+Propositions fusionnées au moment du relevé [9](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/9), [42](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/42).
+
+Propositions relues [6](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/6), [8](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/8), [13](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/13), [20](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/20), [21](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/21), [22](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/22), [36](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/36), [44](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/44), [45](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/45).
+
+### Nandja
+
+Propositions fusionnées au moment du relevé [47](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/47), [48](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/48), [49](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/49), [50](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/50), [51](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/51), [53](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/53).
+
+Propositions relues [7](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/7), [13](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/13), [14](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/14), [17](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/17), [18](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/18), [22](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/22), [28](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/28), [35](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/35), [36](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/36), [41](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/41), [44](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/44).
+
+## Relevés historiques
+
+Les états suivants sont conservés pour la chronologie. Ils précèdent les dernières corrections et ne donnent pas le solde actuel des tâches.
+
 # Point du 22 décembre 2026
 
 Relevé avant ce commit, sur les 53 branches de GestBiblio. La branche main est au commit e02c15d. Les chiffres ci dessous remplacent ceux du 19 décembre pour le suivi. Les relevés précédents restent à la fin du fichier.
