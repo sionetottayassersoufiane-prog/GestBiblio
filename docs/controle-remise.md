@@ -16,12 +16,32 @@ Le 28 décembre, on vise 18 h à Ouagadougou. La limite est fixée à 23 h 59. S
 
 Pour chaque personne évaluée, indiquer le rôle réellement tenu, une contribution vérifiable avec son lien, un exemple d’entraide et une piste de progrès. Reporter ces éléments dans le formulaire demandé. Garder les appréciations personnelles hors du dépôt public.
 
-## État opérationnel au 21 décembre 2026
+## Point du 22 décembre 2026
 
-- Les PR #36 et #46 ont reçu des commits correctifs sur leurs branches : compléter les prérequis de l'archive et placer les tests membres dans `tests/`. Les auteurs doivent vérifier ces commits et relancer les tests sur la branche intégrée.
-- Les PR #44 et #45 attendent une revue indépendante ; elles ne doivent pas être auto-approuvées par leur auteur.
-- La PR #43 reste le support de recette commune. Elle ne doit être déclarée prête qu'après exécution et consignation des parcours.
-- Aucun résultat d'exécution CI n'est disponible pour les derniers commits correctifs. L'exécution de `python verifier.py`, de `python recette25.py` et de la recette manuelle sur `main` reste à prouver.
-- Ne créer le tag v1.0 et ne publier l'archive qu'après réussite des contrôles sur un SHA précis de `main`.
+Les [contrôles sur main](https://github.com/sionetottayassersoufiane-prog/GestBiblio/actions/runs/51067112288) ont réussi au commit 0eaa245 après intégration des PR 48 et 53. Les 52 tests de ce commit ont aussi été rejoués localement. Les PR 44 et 45 ont rejoint la branche de répétition. Leurs documents restent à intégrer dans main.
 
-Cette liste est un état de suivi, pas une attestation de validation.
+Le README de la PR 54 utilise recette25.py. Vérifier sa présence dans le dossier distribué avant de suivre le guide. Les 76 tests et les 12 scénarios réussis sur la copie locale de clôture ne constituent pas une recette de la version publiée.
+
+## Points à confirmer avant la remise
+
+1. Chacun a 10 commits, 3 PR fusionnées et 3 revues commentées au minimum
+
+2. Chaque module contient aussi une contribution d’un autre membre
+
+3. Les cartes terminées renvoient aux PR fusionnées et les exceptions sont expliquées
+
+4. Une PR explique un conflit réel et sa résolution
+
+5. Les tests des quatre modules passent avec la commande du README
+
+6. Le README explique comment installer et utiliser le programme et indique les rôles et le lien Trello
+
+7. La version v1.0 est publiée et les quatre fiches de coévaluation sont prêtes
+
+8. Le professeur peut ouvrir le tableau et le dépôt
+
+9. Les deux liens sont remis avant 23 h 59
+
+10. Vérifier le contenu de la version téléchargée sur un poste propre avant de transmettre les liens
+
+Conserver le lien de la version, le commit de main, la date et le reçu de remise. Les fiches personnelles restent privées.
