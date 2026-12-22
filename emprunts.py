@@ -27,7 +27,7 @@ def emprunter(livre_id, membre_id, debut, echeance):
             raise ValueError("Livre déjà emprunté")
         debut_ancien = _date(ancien["debut"])
         retour_ancien = _date(ancien["retour"])
-        if d <= retour_ancien and e >= debut_ancien:
+        if d < retour_ancien and e >= debut_ancien:
             raise ValueError("Période d'emprunt chevauchante")
     fiche = dict(id=prochain(lignes), livre_id=livre_id, membre_id=membre_id,
                  debut=d.isoformat(), echeance=e.isoformat(), retour=None)
@@ -66,3 +66,19 @@ def en_cours(reference=None):
 
 def en_retard(reference=None):
     return [p for p in en_cours(reference) if p["retard"]]
+
+
+def details(prets):
+    """Ajoute le titre du livre et le nom du membre à chaque prêt actif."""
+    import livres
+
+    titres = {fiche["id"]: fiche["titre"] for fiche in livres.lister()}
+    noms = {
+        fiche["id"]: fiche["nom"]
+        for fiche in charger("membres")
+        if fiche.get("actif", True)
+    }
+    return [
+        dict(pret, titre=titres[pret["livre_id"]], nom=noms[pret["membre_id"]])
+        for pret in prets
+    ]
