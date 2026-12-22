@@ -9,3 +9,11 @@ Avec les versions 40621e3 et a58bc8e et un fichier de base vide, la commande `gi
 Le code de lecture de la PR 16 est intégralement présent dans celui de Doriane. Pour la copie locale commune, on a donc gardé la version de Doriane avec la numérotation, la recherche de fiche et la sauvegarde. On a aussi conservé les tests de lecture de la PR 16.
 
 Le relevé de 30 tests correspond à un essai local historique. Les propositions 9 et 16 sont depuis intégrées dans main. Le contrôle du 22 décembre sur 0eaa245 a donné 52 tests réussis. Ce relevé ne remplace pas la trace du conflit local.
+
+## Conflit de la branche de recette du 22 décembre
+
+La [PR 43](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/43) était en conflit avec main. Le [commit de résolution](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/0ea9a270b4f3416c230e9a30baa93bf61fd15718) réunit le travail de la branche de recette 429dfba et main 5a25bd0. Les deux historiques sont conservés.
+
+Dans emprunts.py, on garde le contrôle des chevauchements et les détails des prêts de main. Dans membres.py, la version de répétition conserve la modification et la désinscription nécessaires au menu. Le classement conserve les tests du retrait, en plus de la correction de la PR 41. Les documents de recette, les tests de redémarrage et les menus restent disponibles sur la branche commune. La version de répétition sert aux contrôles pendant que les propositions individuelles attendent leur intégration.
+
+Sur la copie extraite du commit 0ea9a27, les commandes `python verifier.py` et `python recette25.py` ont exécuté respectivement 68 tests et 12 scénarios avec succès. On a également relancé le programme après un prêt et vérifié que l’occupation passe de 100 % à 0 % après le retour. Les [contrôles GitHub](https://github.com/sionetottayassersoufiane-prog/GestBiblio/actions/runs/51116346619) ont réussi sur cette branche. Ces résultats concernent la répétition.
