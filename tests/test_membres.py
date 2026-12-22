@@ -37,6 +37,14 @@ class Membres(TestCase):
         self.assertEqual(modifie["nom"], "Awa Traore")
         self.assertEqual(membres.lister(), [a, modifie])
 
+    def test_modifier_nettoie_espaces_autour_du_nom(self):
+        a = membres.inscrire("Ali")
+
+        modifie = membres.modifier(a["id"], "  Ali Traore  ")
+
+        self.assertEqual(modifie["nom"], "Ali Traore")
+        self.assertEqual(modifie["id"], a["id"])
+
     def test_refuse_nom_vide_sans_modifier_la_fiche(self):
         a = membres.inscrire("Ali")
 
