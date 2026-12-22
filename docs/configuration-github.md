@@ -13,6 +13,8 @@ Carte : https://trello.com/c/Yfm3RVtT
 | Protection de main | Le 14 décembre, une approbation était exigée sans dérogation |
 | GitHub dans Trello | Connexion au dépôt observée le 14 décembre |
 
-## Ce qui reste à vérifier
+## Vérification du 22 décembre 2026
 
-Confirmer les droits de l’enseignant et vérifier que la règle de protection est toujours active avant la première fusion. Pour chaque carte, contrôler le lien vers la demande de fusion et le lien de retour vers Trello.
+GitHub confirme un accès administrateur pour Soufiane et un accès en écriture pour Doriane, Nandja et Cédric. La branche main est protégée. La réponse de GitHub ne liste aucun contrôle de statut obligatoire. Le nombre actuel d’approbations exigées par la configuration détaillée reste à confirmer.
+
+Les [tests sur main](https://github.com/sionetottayassersoufiane-prog/GestBiblio/actions/runs/50999380110) ont réussi sur e02c15d. On conserve une relecture indépendante et des tests réussis avant la fusion. L’accès du professeur au dépôt et au tableau reste à vérifier avant la remise.
