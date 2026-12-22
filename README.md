@@ -61,10 +61,10 @@ Une seule personne doit ouvrir l'application à la fois. Pour sauvegarder les do
 
 ## Équipe et documentation
 
-- Soufiane travaille sur les livres et accompagne Nandja sur les emprunts.
-- Nandja travaille sur les emprunts.
-- Cédric travaille sur les statistiques.
-- Doriane travaille sur les membres.
+- Soufiane : livres.
+- Nandja : emprunts.
+- Cédric : statistiques.
+- Doriane : membres.
 
 La répartition et la rotation des rôles sont décrites dans la [charte de l'équipe](docs/charte.md). Pour les vérifications, consulte le [plan de recette](docs/recette.md) et le [bilan des tests](docs/bilan.md). En cas d'incident, suis la [fiche de dépannage](docs/depannage.md).
 
