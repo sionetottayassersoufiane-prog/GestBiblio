@@ -30,4 +30,4 @@ Au jalon 4, Nandja coordonne, Cédric intègre, Doriane vérifie la qualité et 
 
 Ouvre une seule session à la fois. Avant une démonstration, ferme le programme et copie le dossier data si tu veux garder tes essais. Si un fichier est illisible, conserve une copie du dossier puis restaure ensemble les trois fichiers JSON depuis la même sauvegarde. Évite de publier les données sur GitHub.
 
-Consulte [le bilan et les vérifications à faire](docs/bilan.md) avant toute intégration.
+Consulte [le bilan et les vérifications à faire](docs/bilan.md) avant toute intégration et la [fiche de dépannage du bibliothécaire](docs/depannage.md) en cas d'incident.
