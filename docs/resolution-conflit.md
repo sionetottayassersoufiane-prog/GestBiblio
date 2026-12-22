@@ -8,4 +8,4 @@ Avec les versions 40621e3 et a58bc8e et un fichier de base vide, la commande `gi
 
 Le code de lecture de la PR 16 est intégralement présent dans celui de Doriane. Pour la copie locale commune, on a donc gardé la version de Doriane avec la numérotation, la recherche de fiche et la sauvegarde. On a aussi conservé les tests de lecture de la PR 16.
 
-Les 30 tests locaux sont passés, dont la lecture de fichiers invalides et la création de deux homonymes. La résolution est vérifiée localement. Il reste à faire intégrer sur GitHub la même version de stockage.py et à revérifier la PR 9 après les [changements communs](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/11). On garde les deux historiques.
+Le relevé de 30 tests correspond à un essai local historique. Les propositions 9 et 16 sont depuis intégrées dans main. Le contrôle du 22 décembre sur 0eaa245 a donné 52 tests réussis. Ce relevé ne remplace pas la trace du conflit local.
