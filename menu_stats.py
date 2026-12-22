@@ -12,7 +12,7 @@ def menu():
                 print(membre["id"], membre["nom"], membre["prets"])
             print(f"Occupation du catalogue : {stats.taux_occupation():g} %")
         except (OSError, ValueError) as erreur:
-            print(erreur)
+            print(str(erreur))
         choix = input("1 Actualiser  0 Retour > ").strip()
         if choix == "0":
             return
