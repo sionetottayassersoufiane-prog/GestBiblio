@@ -28,11 +28,13 @@ class Chevauchement(TestCase):
 
         self.assertEqual(stockage.charger("emprunts"), avant)
 
-    def test_refuse_chevauchement_le_jour_du_retour(self):
+    def test_autorise_un_nouveau_pret_le_jour_du_retour(self):
         ancien = emprunter(self.livre["id"], 1, "2026-01-01", "2026-01-10")
         retourner(ancien["id"], "2026-01-04")
-
-        with self.assertRaisesRegex(ValueError, "chevauch"):
+        suite = emprunter(self.livre["id"], 1, "2026-01-04", "2026-01-06")
+        self.assertNotEqual(suite["id"], ancien["id"])
+        self.assertEqual(stockage.charger("emprunts")[0]["retour"], suite["debut"])
+        with self.assertRaisesRegex(ValueError, "déjà emprunté"):
             emprunter(self.livre["id"], 1, "2026-01-04", "2026-01-06")
 
     def test_autorise_periode_apres_le_retour(self):
@@ -41,6 +43,7 @@ class Chevauchement(TestCase):
 
         nouveau = emprunter(self.livre["id"], 1, "2026-01-05", "2026-01-08")
         self.assertEqual(nouveau["debut"], "2026-01-05")
+
     def test_autorise_chevauchement_pour_un_autre_livre(self):
         ancien = emprunter(self.livre["id"], 1, "2026-01-01", "2026-01-10")
         retourner(ancien["id"], "2026-01-04")
@@ -50,4 +53,3 @@ class Chevauchement(TestCase):
 
         self.assertEqual(nouveau["livre_id"], autre_livre["id"])
         self.assertEqual(nouveau["debut"], "2026-01-02")
-
