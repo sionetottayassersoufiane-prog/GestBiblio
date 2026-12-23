@@ -4,30 +4,34 @@ NOM = "membres"
 
 
 def champs(nom):
-    if not isinstance(nom, str) or not nom.strip():
-        raise ValueError("Le nom est obligatoire")
-    return {"nom": nom.strip()}
+    valeurs = {"nom": nom.strip()}
+    if not all(valeurs.values()):
+        raise ValueError("Tous les champs sont obligatoires")
+    return valeurs
 
 
 def inscrire(nom):
+    if not nom or not nom.strip():
+        raise ValueError("Le nom est obligatoire")
+
     lignes = charger(NOM)
     fiche = dict(id=prochain(lignes), actif=True, **champs(nom))
     enregistrer(NOM, lignes + [fiche])
     return fiche
 
 
+def modifier(id, nom):
+    valeurs = champs(nom)
+    trouver(NOM, id)
+    lignes = charger(NOM)
+    fiche = next(x for x in lignes if x["id"] == id and x.get("actif", True))
+    fiche.update(valeurs)
+    enregistrer(NOM, lignes)
+    return fiche
+
+
 def lister():
     return [x for x in charger(NOM) if x["actif"]]
-
-
-def modifier(id, nom):
-    lignes = charger(NOM)
-    for fiche in lignes:
-        if fiche["id"] == id and fiche["actif"]:
-            fiche.update(champs(nom))
-            enregistrer(NOM, lignes)
-            return fiche
-    raise ValueError("Membre inconnu ou inactif")
 
 
 def desinscrire(id):
