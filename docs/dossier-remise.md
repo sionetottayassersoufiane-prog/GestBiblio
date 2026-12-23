@@ -25,7 +25,7 @@ Les liens ci-dessous ouvrent directement les fichiers ou les travaux concernés 
 
 ## 3. Collaboration de l'équipe
 
-L'audit actualisé après la fusion de la [PR #56](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/56) recense **47 PR fusionnées : 43 directement dans `main` et 4 dans des branches intermédiaires**. Les PR fermées sans fusion ne sont pas comptées. La PR #56 ajoute trois commits au relevé de l'auteur Soufiane ; les détails et les limites de comptage sont consignés dans l'audit détaillé.
+L'audit actualisé après la fusion de la [PR #56](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/56) recense **47 PR fusionnées : 43 directement dans `main` et 4 dans des branches intermédiaires**. Les PR fermées sans fusion sont exclues. Répartition : Soufiane, 33 PR directes ; Nandja, 6 PR directes ; Cédric, 1 PR directe et 2 dans des branches intermédiaires ; Doriane, 3 PR directes et 2 dans des branches intermédiaires. La PR #56 ajoute une fusion directe au total de Soufiane. Les chiffres de commits hors fusion ne sont pas recalculés ici.
 
 - **Charte d'équipe — PR #17 :** fusionnée dans `main`. Les accords des membres sont consignés dans la discussion.
 - **Résolution de conflit — PR #35 :** fusionnée dans `main`, avec échanges et résolution documentés.
@@ -57,6 +57,10 @@ Le workflow de publication de la [version v1.0](https://github.com/sionetottayas
 
 Le [workflow de publication](https://github.com/sionetottayassersoufiane-prog/GestBiblio/actions/runs/51332319237) permet de consulter les résultats techniques.
 
-## 6. Conclusion
+## 6. État de la remise
+
+La remise au professeur n'est pas encore effectuée.
+
+## 7. Conclusion
 
 Le dépôt GitHub donne accès au code source, aux fichiers de documentation, aux tests, aux propositions de modification, aux revues et à la version publiée. Les liens directs de ce dossier permettent de consulter les réalisations et les preuves associées.
