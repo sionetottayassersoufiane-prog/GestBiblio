@@ -14,3 +14,8 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 verifier.py
+      - name: Vérifier la création de l'archive candidate
+        if: ${{ hashFiles('preparer_version.py') != '' }}
+        run: |
+          python3 preparer_version.py
+          python3 -m zipfile -t "../GestBiblio-candidat-$(git rev-parse --short=10 HEAD).zip"
