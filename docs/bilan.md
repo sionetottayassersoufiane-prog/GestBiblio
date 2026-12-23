@@ -1,3 +1,11 @@
+# Vérification après intégration — 23 décembre 2026
+
+Le commit [798a9b2816](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/798a9b28167d2de2294f3bcf70d198cf013a8e2e) a passé la [CI sur main](https://github.com/sionetottayassersoufiane-prog/GestBiblio/actions/runs/51329917701) : 79 tests réussis, dont le parcours console après redémarrage et la recette sur données fictives. Le script preparer_version.py a créé le ZIP depuis ce commit, exécuté les 79 tests sur les fichiers extraits du commit, puis la CI a contrôlé l'intégrité du ZIP. Les quatre modules et le README sont intégrés.
+
+La proposition de publication v1.0 prévoit en plus d'extraire l'archive et de relancer verifier.py et recette25.py sur son contenu avant toute publication. Le compte rendu ci-dessous conserve les résultats historiques et les essais manuels à confirmer séparément.
+
+---
+
 # Répétition du 21 décembre
 
 ## Résultats locaux consignés
