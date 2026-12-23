@@ -1,3 +1,18 @@
+# Actualisation après les fusions #52 et #54 — 23 décembre 2026
+
+Les données GitHub recensent désormais **41 PR fusionnées**, dont **37 vers main** et **4 vers des branches intermédiaires**. Les PR fermées sans fusion sont exclues.
+
+| Compte | Vers main | Autres branches | Total |
+| --- | ---: | ---: | ---: |
+| sionetottayassersoufiane-prog | 28 | 0 | 28 |
+| JH04-bot | 6 | 0 | 6 |
+| dorianekoara | 2 | 2 | 4 |
+| Cedric-devlab | 1 | 2 | 3 |
+
+Les nouvelles fusions de Doriane sont [#52](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/52) (branche Membres) et [#54](https://github.com/sionetottayassersoufiane-prog/GestBiblio/pull/54) (branche de recette). Elles ne sont pas des fusions vers main. La distinction reste essentielle pour le contrôle du barème. Les contributions croisées, les relais effectifs et la validation indépendante doivent être confirmés par les membres eux-mêmes. Le décompte ci-dessous est conservé comme historique.
+
+---
+
 # Actualisation du 23 décembre 2026
 
 Décompte GitHub des PR effectivement fusionnées, toutes branches cibles confondues, avant cette mise à jour : 39. Les PR fermées sans fusion sont exclues.
