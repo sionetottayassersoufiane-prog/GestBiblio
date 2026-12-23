@@ -1,0 +1,21 @@
+from stockage import charger, enregistrer, prochain, trouver
+
+NOM = "membres"
+
+
+def champs(nom):
+    valeurs = {"nom": nom.strip()}
+    if not all(valeurs.values()):
+        raise ValueError("Tous les champs sont obligatoires")
+    return valeurs
+
+
+def inscrire(nom):
+    lignes = charger(NOM)
+    fiche = dict(id=prochain(lignes), actif=True, **champs(nom))
+    enregistrer(NOM, lignes + [fiche])
+    return fiche
+
+
+def lister():
+    return [x for x in charger(NOM) if x["actif"]]
