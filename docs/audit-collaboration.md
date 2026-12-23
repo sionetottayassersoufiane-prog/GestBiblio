@@ -1,3 +1,21 @@
+# Bilan après intégration — 23 décembre 2026
+
+Relevé de la branche main au commit [798a9b2816](https://github.com/sionetottayassersoufiane-prog/GestBiblio/commit/798a9b28167d2de2294f3bcf70d198cf013a8e2e), avant la proposition de publication.
+
+| Membre | Commits hors fusion dans main | PR fusionnées directement dans main | PR fusionnées dans des branches intermédiaires | Total PR |
+| --- | ---: | ---: | ---: | ---: |
+| Soufiane | 72 | 32 | 0 | 32 |
+| Nandja | 19 | 6 | 0 | 6 |
+| Cédric | 21 | 1 | 2 | 3 |
+| Doriane | 14 | 3 | 2 | 5 |
+| Total | 126 | 42 | 4 | 46 |
+
+Les 180 commits accessibles depuis main comprennent 54 commits de fusion. Les PR #44, #45, #52 et #54, fusionnées initialement dans des branches intermédiaires, sont désormais intégrées à main via #43 ou #46. Les seuils numériques sont satisfaits en comptant ces PR ; si le barème exige trois PR directement vers main, Cédric n'en a qu'une. Les chiffres ne certifient pas à eux seuls la qualité ni l'autonomie des contributions, les revues écrites, les contributions croisées et les relais réels.
+
+La [CI finale](https://github.com/sionetottayassersoufiane-prog/GestBiblio/actions/runs/51329917701) a exécuté 79 tests avec succès, y compris la recette automatisée, puis construit et contrôlé le ZIP. Les validations personnelles, la recette manuelle et la remise restent distinctes.
+
+---
+
 # Actualisation après les fusions #52 et #54 — 23 décembre 2026
 
 Les données GitHub recensent désormais **41 PR fusionnées**, dont **37 vers main** et **4 vers des branches intermédiaires**. Les PR fermées sans fusion sont exclues.
