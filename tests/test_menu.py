@@ -35,3 +35,28 @@ class Saisie(TestCase):
         with patch.dict("sys.modules", {"stockage": stockage}), patch("main.main") as menu, patch("builtins.print"):
             self.assertEqual(main.demarrer(), 1)
             menu.assert_not_called()
+
+    def test_le_choix_statistiques_ouvre_le_bon_module(self):
+        module = Mock()
+        with patch("builtins.input", side_effect=["4", "0"]), patch(
+            "main.import_module", return_value=module
+        ) as importer:
+            main.main()
+        importer.assert_called_once_with("menu_stats")
+        module.menu.assert_called_once_with()
+
+    def test_module_absent_retour_accueil(self):
+        erreur = ModuleNotFoundError("module absent", name="menu_membres")
+        with patch("builtins.input", side_effect=["2", "0"]), patch(
+            "main.import_module", side_effect=erreur
+        ), patch("builtins.print") as sortie:
+            main.main()
+        sortie.assert_any_call("Rubrique indisponible")
+
+    def test_dependance_interne_absente_non_masquee(self):
+        erreur = ModuleNotFoundError("dependance absente", name="dependance")
+        with patch("builtins.input", side_effect=["2"]), patch(
+            "main.import_module", side_effect=erreur
+        ), patch("builtins.print"):
+            with self.assertRaises(ModuleNotFoundError):
+                main.main()
