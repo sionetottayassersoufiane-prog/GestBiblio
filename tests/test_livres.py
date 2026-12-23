@@ -50,3 +50,12 @@ class TestLivres(unittest.TestCase):
         with self.assertRaises(ValueError):
             livres.supprimer(a["id"])
         self.assertEqual(livres.lister(), [a])
+
+    def test_recherche_sans_accents(self):
+        a = livres.ajouter("Économie générale", "KABORE")
+        self.assertEqual(livres.rechercher("economie generale"), [a])
+        self.assertEqual(livres.rechercher("kaboré"), [a])
+        self.assertEqual(livres.rechercher("ÉCONOMIE"), [a])
+        self.assertEqual(livres.rechercher(" "), [])
+        livres.supprimer(a["id"])
+        self.assertEqual(livres.rechercher("economie"), [])
