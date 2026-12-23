@@ -47,10 +47,11 @@ def supprimer(numero):
 
 def rechercher(texte):
     """Renvoie les exemplaires actifs dont le titre ou l'auteur contient le texte."""
-    from unicodedata import normalize
+    from unicodedata import normalize, combining
 
     def normaliser(valeur):
-        return normalize("NFC", valeur.strip()).casefold()
+        return "".join(c for c in normalize("NFD", valeur.strip().casefold())
+                       if not combining(c))
 
     motif = normaliser(texte)
     if not motif:
