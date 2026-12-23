@@ -1,0 +1,59 @@
+name: Publication GestBiblio v1.0
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release-v1.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gestbiblio-release-v1
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Tester le commit intégré
+        run: |
+          python3 verifier.py
+          python3 recette25.py
+      - name: Construire et vérifier le ZIP
+        run: |
+          set -eu
+          python3 preparer_version.py
+          archive="../GestBiblio-candidat-$(git rev-parse --short=10 HEAD).zip"
+          python3 -m zipfile -t "$archive"
+          dossier="$(mktemp -d)"
+          python3 -m zipfile -e "$archive" "$dossier"
+          (cd "$dossier" && python3 verifier.py && python3 recette25.py)
+          cp "$archive" "$RUNNER_TEMP/GestBiblio-v1.0.zip"
+          (cd "$RUNNER_TEMP" && sha256sum GestBiblio-v1.0.zip > GestBiblio-v1.0.zip.sha256)
+      - name: Publier la version validée
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          if gh release view v1.0 >/dev/null 2>&1; then
+            echo "La version v1.0 existe déjà ; aucune modification automatique."
+            exit 0
+          fi
+          gh release create v1.0 \
+            "$RUNNER_TEMP/GestBiblio-v1.0.zip" \
+            "$RUNNER_TEMP/GestBiblio-v1.0.zip.sha256" \
+            --target "$GITHUB_SHA" \
+            --title "GestBiblio v1.0" \
+            --notes "Première version intégrée : livres, membres, emprunts et statistiques. Python 3.10+, stockage JSON local. Les tests, les scénarios de recette et la vérification de l'archive sont exécutés avant publication. Consulter README.md pour l'installation."
+          gh release view v1.0 --json url,tagName,assets
