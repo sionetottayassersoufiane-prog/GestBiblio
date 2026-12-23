@@ -6,7 +6,7 @@ Ce document regroupe des liens directs vers les réalisations, les discussions e
 
 ## 1. Chiffres de collaboration
 
-L'audit historique actualisé après la PR #56 recense **47 PR fusionnées**, dont **43 directement dans `main`** et **4 dans des branches intermédiaires**. Les PR fermées sans fusion sont exclues. La PR #56 a été fusionnée dans `main` et apporte trois commits au relevé de l'auteur Soufiane. Pour le détail par membre, les règles de comptage et les limites de l'audit, consulter [docs/audit-collaboration.md](https://github.com/sionetottayassersoufiane-prog/GestBiblio/blob/main/docs/audit-collaboration.md).
+L'audit historique actualisé après la PR #56 recense **47 PR fusionnées**, dont **43 directement dans `main`** et **4 dans des branches intermédiaires**. Les PR fermées sans fusion sont exclues. Répartition : Soufiane, 33 PR directes ; Nandja, 6 PR directes ; Cédric, 1 PR directe et 2 dans des branches intermédiaires ; Doriane, 3 PR directes et 2 dans des branches intermédiaires. Les chiffres de commits hors fusion ne sont pas recalculés dans ce résumé. Pour les règles de comptage et les limites, consulter [docs/audit-collaboration.md](https://github.com/sionetottayassersoufiane-prog/GestBiblio/blob/main/docs/audit-collaboration.md).
 
 ## 2. Fichiers du projet
 
